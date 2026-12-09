@@ -1,5 +1,4 @@
 import 'dart:convert';
-
 import 'package:fluttertest/models/login_model.dart';
 import 'package:fluttertest/pages/menu_drawer_page.dart';
 import 'package:get/get.dart';

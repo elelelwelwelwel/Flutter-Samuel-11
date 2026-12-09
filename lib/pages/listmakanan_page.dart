@@ -39,6 +39,11 @@ class ListMakananPage extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
+                          Image.network(
+                            makanan.gambarMakanan,
+                            width: 200,
+                            height: 200,
+                          ),
                           Text(
                             makanan.namaMakanan,
                             style: TextStyle(fontSize: 20),
